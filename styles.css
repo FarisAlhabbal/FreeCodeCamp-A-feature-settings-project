@@ -1,0 +1,31 @@
+
+input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  appearance: none;
+  border: 2px solid #f79889;
+  cursor: pointer;
+  border-radius: 4px;
+  background-color: white;
+  /*transition: all 0.3s;*/
+  vertical-align: middle;
+  margin-right: 15px;
+}
+
+
+input[type="checkbox"]:checked {
+  background-color: #f1be32;
+  border-color: #e2a60d;
+}
+
+input[type="checkbox"]:checked::before {
+  content: "✓";
+  display: block;
+  text-align: center;
+  background-color: #f1be32;
+  border-color: #e2a60d;
+
+}
+input[type="checkbox"]:checked::after{
+  content: "✓";
+}
